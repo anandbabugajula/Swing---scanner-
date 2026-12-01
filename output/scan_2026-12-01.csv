@@ -1,0 +1,4 @@
+Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
+MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2689.4,2705.0,2476.0,3277.5,8.5,2.5,8.5,2.3,0.8,132.0,Yes,59.0,54.0,5,2,5410.0
+AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,A: Base near trigger,1791.8,1859.9,1684.62,2298.1,9.4,2.5,5.9,2.3,0.8,254.0,Yes,55.0,55.0,0,2,3720.0
+TECHM,Tech Mahindra Ltd.,Information Technology,A: Base near trigger,906.95,930.0,849.25,1131.88,8.7,2.5,9.1,2.7,0.9,392.0,Yes,50.0,53.0,-3,6,5580.0
