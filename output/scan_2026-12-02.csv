@@ -1,0 +1,10 @@
+Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
+DIVISLAB,Divi's Laboratories Ltd.,Healthcare,A: Base near trigger,12375.0,12162.0,10954.0,15182.0,9.9,2.5,27.9,2.6,0.7,931.0,Yes,75.0,75.0,0,0,0.0
+INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,A: Base near trigger,912.95,925.75,865.4,1076.62,6.5,2.5,23.2,2.4,0.5,400.0,-,67.0,67.0,0,8,7406.0
+AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,A: Base near trigger,1826.5,1859.9,1778.0,2064.65,4.4,2.5,5.4,2.4,0.6,277.0,Yes,65.0,55.0,10,6,11159.0
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,518.7,525.2,474.65,651.58,9.6,2.5,16.4,2.2,0.7,932.0,Yes,64.0,64.0,0,9,4727.0
+ICICIBANK,ICICI Bank Ltd.,Financial Services,A: Base near trigger,1648.8,1685.1,1563.1,1990.1,7.2,2.5,9.8,2.3,0.5,2958.0,Yes,62.0,62.0,0,4,6740.0
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,A: Base near trigger,1905.3,1979.0,1845.6,2312.5,6.7,2.5,5.5,2.5,1.1,566.0,Yes,52.0,52.0,0,3,5937.0
+ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,372.9,382.0,356.5,445.75,6.7,2.5,7.6,2.8,0.5,815.0,-,51.0,51.0,0,19,7258.0
+MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2707.1,2749.7,2584.0,3163.95,6.0,2.5,7.6,2.3,0.3,136.0,Yes,51.0,59.0,-8,3,8249.0
+MARICO,Marico Ltd.,Fast Moving Consumer Goods,A: Base near trigger,925.35,942.7,891.1,1071.7,5.5,2.5,5.5,2.1,0.4,273.0,-,51.0,51.0,0,9,8484.0
