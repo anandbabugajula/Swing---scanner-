@@ -1,8 +1,8 @@
 Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
-INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,A: Base near trigger,901.9,925.75,865.4,1076.62,6.5,2.5,15.7,2.4,0.9,401.0,-,62.0,67.0,-5,8,7406.0
-ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,A: Base near trigger,1921.9,1979.0,1845.6,2312.5,6.7,2.5,14.1,2.4,0.6,555.0,Yes,58.0,52.0,6,3,5937.0
-MARICO,Marico Ltd.,Fast Moving Consumer Goods,A: Base near trigger,939.3,943.0,895.25,1062.38,5.1,2.5,8.0,2.0,0.9,220.0,Yes,58.0,51.0,7,10,9430.0
-KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,517.35,525.2,481.45,634.58,8.3,2.5,16.8,2.1,0.5,921.0,-,57.0,64.0,-7,11,5777.0
-MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2735.0,2755.3,2584.0,3183.55,6.2,2.5,6.5,2.2,1.1,135.0,Yes,55.0,51.0,4,2,5511.0
-ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,375.95,382.0,356.5,445.75,6.7,2.5,8.1,2.7,0.8,817.0,-,53.0,51.0,2,19,7258.0
-ICICIBANK,ICICI Bank Ltd.,Financial Services,A: Base near trigger,1643.0,1685.1,1563.1,1990.1,7.2,2.5,6.5,2.3,0.8,2975.0,-,50.0,62.0,-12,4,6740.0
+INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,A: Base near trigger,901.9,925.75,865.4,1076.62,6.5,2.5,15.7,2.4,0.9,401.0,-,62.0,62.0,0,8,7406.0
+MARICO,Marico Ltd.,Fast Moving Consumer Goods,A: Base near trigger,939.3,943.0,895.25,1062.38,5.1,2.5,8.0,2.0,0.9,220.0,Yes,58.0,58.0,0,10,9430.0
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,A: Base near trigger,1921.9,1979.0,1845.6,2312.5,6.7,2.5,14.1,2.4,0.6,555.0,Yes,58.0,58.0,0,3,5937.0
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,517.35,525.2,481.45,634.58,8.3,2.5,16.8,2.1,0.5,921.0,-,57.0,57.0,0,11,5777.0
+MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2735.0,2755.3,2584.0,3183.55,6.2,2.5,6.5,2.2,1.1,135.0,Yes,55.0,55.0,0,2,5511.0
+ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,375.95,382.0,356.5,445.75,6.7,2.5,8.1,2.7,0.8,817.0,-,53.0,53.0,0,19,7258.0
+ICICIBANK,ICICI Bank Ltd.,Financial Services,A: Base near trigger,1643.0,1685.1,1563.1,1990.1,7.2,2.5,6.5,2.3,0.8,2975.0,-,50.0,50.0,0,4,6740.0
