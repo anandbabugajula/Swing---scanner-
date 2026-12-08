@@ -16,7 +16,7 @@
     "next": "2026-11-20"
   },
   "AUROPHARMA.NS": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-08",
     "next": "2027-02-09"
   },
   "TORNTPHARM.NS": {
@@ -44,7 +44,7 @@
     "next": "2026-11-12"
   },
   "MOTILALOFS.NS": {
-    "checked": "2026-09-11",
+    "checked": "2026-12-08",
     "next": null
   },
   "RADICO.NS": {
@@ -88,7 +88,7 @@
     "next": "2026-11-12"
   },
   "LICHSGFIN.NS": {
-    "checked": "2026-11-06",
+    "checked": "2026-12-08",
     "next": "2027-01-28"
   },
   "PAYTM.NS": {
@@ -132,7 +132,7 @@
     "next": "2027-01-14"
   },
   "DLF.NS": {
-    "checked": "2026-11-03",
+    "checked": "2026-12-08",
     "next": "2027-01-14"
   },
   "UNIONBANK.NS": {
@@ -152,7 +152,7 @@
     "next": "2027-02-03"
   },
   "MANKIND.NS": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-08",
     "next": "2027-01-26"
   },
   "ICICIBANK.NS": {
@@ -162,5 +162,13 @@
   "MARICO.NS": {
     "checked": "2026-12-02",
     "next": "2027-01-29"
+  },
+  "DRREDDY.NS": {
+    "checked": "2026-12-08",
+    "next": "2027-01-21"
+  },
+  "AXISBANK.NS": {
+    "checked": "2026-12-08",
+    "next": "2027-01-25"
   }
 }

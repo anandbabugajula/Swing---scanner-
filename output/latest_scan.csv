@@ -1,8 +1,13 @@
 Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
-INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,A: Base near trigger,901.9,925.75,865.4,1076.62,6.5,2.5,15.7,2.4,0.9,401.0,-,62.0,62.0,0,8,7406.0
-MARICO,Marico Ltd.,Fast Moving Consumer Goods,A: Base near trigger,939.3,943.0,895.25,1062.38,5.1,2.5,8.0,2.0,0.9,220.0,Yes,58.0,58.0,0,10,9430.0
-ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,A: Base near trigger,1921.9,1979.0,1845.6,2312.5,6.7,2.5,14.1,2.4,0.6,555.0,Yes,58.0,58.0,0,3,5937.0
-KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,517.35,525.2,481.45,634.58,8.3,2.5,16.8,2.1,0.5,921.0,-,57.0,57.0,0,11,5777.0
-MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2735.0,2755.3,2584.0,3183.55,6.2,2.5,6.5,2.2,1.1,135.0,Yes,55.0,55.0,0,2,5511.0
-ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,375.95,382.0,356.5,445.75,6.7,2.5,8.1,2.7,0.8,817.0,-,53.0,53.0,0,19,7258.0
-ICICIBANK,ICICI Bank Ltd.,Financial Services,A: Base near trigger,1643.0,1685.1,1563.1,1990.1,7.2,2.5,6.5,2.3,0.8,2975.0,-,50.0,50.0,0,4,6740.0
+DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,A: Base near trigger,1383.6,1408.3,1348.2,1558.55,4.3,2.5,11.3,2.0,1.2,235.0,Yes,65.0,65.0,0,8,11266.0
+INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,A: Base near trigger,905.85,925.75,869.4,1066.62,6.1,2.5,19.3,2.4,0.5,390.0,-,64.0,62.0,2,8,7406.0
+DLF,DLF Ltd.,Realty,A: Base near trigger,799.0,816.0,740.0,1006.0,9.3,2.5,11.5,2.3,0.8,247.0,Yes,60.0,60.0,0,6,4896.0
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,A: Base near trigger,1917.0,1952.9,1845.6,2221.15,5.5,2.5,9.5,2.3,0.5,526.0,Yes,56.0,58.0,-2,4,7812.0
+MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2750.0,2758.0,2584.0,3193.0,6.3,2.5,9.9,2.2,0.8,133.0,Yes,56.0,55.0,1,2,5516.0
+AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,A: Base near trigger,1901.6,1880.0,1778.0,2135.0,5.4,2.5,6.6,2.3,0.8,280.0,Yes,55.0,55.0,0,4,7520.0
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,A: Base near trigger,1240.7,1277.8,1152.05,1592.18,9.8,2.5,15.3,3.5,0.9,201.0,-,53.0,53.0,0,3,3833.0
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,529.95,525.2,483.95,628.33,7.9,2.5,17.9,2.2,1.2,929.0,-,53.0,57.0,-4,12,6302.0
+AXISBANK,Axis Bank Ltd.,Financial Services,A: Base near trigger,1443.0,1458.9,1325.8,1791.65,9.1,2.5,7.9,2.5,1.5,1179.0,-,52.0,52.0,0,3,4377.0
+ICICIBANK,ICICI Bank Ltd.,Financial Services,A: Base near trigger,1663.0,1685.1,1566.1,1982.6,7.1,2.5,8.8,2.3,0.6,2995.0,-,52.0,50.0,2,4,6740.0
+ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,371.45,382.0,356.5,445.75,6.7,2.5,6.5,2.7,0.4,795.0,-,49.0,53.0,-4,19,7258.0
+LICHSGFIN,LIC Housing Finance Ltd.,Financial Services,A: Base near trigger,604.0,625.8,565.0,777.8,9.7,2.5,6.1,3.2,2.3,224.0,-,39.0,39.0,0,8,5006.0
