@@ -1,31 +1,30 @@
-# 📡 Swing Scan — 2026-12-08
+# 📡 Swing Scan — 2026-12-10
 
 **Market filter:** GREEN-LIGHT: Nifty above 50-DMA, 20-DMA > 50-DMA  
-**Breadth:** 71% of 199 stocks above 50-DMA
+**Breadth:** 74% of 198 stocks above 50-DMA
 
 ## 🎯 Candidates (score-ranked)
 
 | Stock | Setup | Entry | Stop | Target | R:R | Risk% | RS 3m | ΔScore | Qty | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **PNB** | A: Base near trigger | 156.5 | 141.4 | 194.3 | 1:2.5 | 9.7% | +21.4% | 0 | 33 | 68 |
-| **ADANIPORTS** | A: Base near trigger | 1,952.9 | 1,845.6 | 2,221.2 | 1:2.5 | 5.5% | +6.5% | +7 | 4 | 63 |
-| **KOTAKBANK** | A: Base near trigger | 537.0 | 483.9 | 669.8 | 1:2.5 | 9.9% | +15.0% | +10 | 9 | 63 |
-| **AUROPHARMA** | A: Base near trigger | 1,902.6 | 1,778.0 | 2,214.1 | 1:2.5 | 6.5% | +8.2% | +7 | 4 | 62 |
-| **INDHOTEL** | A: Base near trigger | 925.8 | 874.0 | 1,055.1 | 1:2.5 | 5.6% | +16.2% | -2 | 9 | 62 |
-| **ICICIBANK** | A: Base near trigger | 1,685.1 | 1,566.1 | 1,982.6 | 1:2.5 | 7.1% | +7.4% | +8 | 4 | 60 |
-| **MANKIND** | A: Base near trigger | 2,774.2 | 2,584.0 | 3,249.7 | 1:2.5 | 6.9% | +6.6% | +3 | 2 | 59 |
-| **DLF** | A: Base near trigger | 816.0 | 749.0 | 983.6 | 1:2.5 | 8.2% | +8.3% | -2 | 7 | 58 |
-| **AXISBANK** | A: Base near trigger | 1,462.7 | 1,325.8 | 1,805.0 | 1:2.5 | 9.4% | +7.6% | +2 | 3 | 54 |
-| **ETERNAL** | A: Base near trigger | 382.0 | 356.5 | 445.8 | 1:2.5 | 6.7% | +7.4% | +2 | 19 | 51 |
-| **UNIONBANK** | A: Base near trigger | 219.7 | 201.2 | 265.9 | 1:2.5 | 8.4% | +5.2% | 0 | 27 | 49 |
+| **DRREDDY** | A: Base near trigger | 1,441.8 | 1,348.2 | 1,675.8 | 1:2.5 | 6.5% | +16.6% | 0 | 5 | 66 |
+| **AUROPHARMA** | A: Base near trigger | 1,915.0 | 1,778.0 | 2,257.5 | 1:2.5 | 7.2% | +7.3% | 0 | 3 | 62 |
+| **INDHOTEL** | A: Base near trigger | 925.8 | 874.0 | 1,055.1 | 1:2.5 | 5.6% | +14.9% | 0 | 9 | 62 |
+| **INDIGO** | A: Base near trigger | 5,765.0 | 5,409.0 | 6,655.0 | 1:2.5 | 6.2% | +5.3% | 0 | 1 | 62 |
+| **MANKIND** | A: Base near trigger | 2,776.7 | 2,584.0 | 3,258.4 | 1:2.5 | 6.9% | +8.5% | +3 | 2 | 62 |
+| **DLF** | A: Base near trigger | 816.0 | 749.0 | 983.6 | 1:2.5 | 8.2% | +9.2% | +3 | 7 | 61 |
+| **ICICIBANK** | A: Base near trigger | 1,685.1 | 1,577.0 | 1,955.3 | 1:2.5 | 6.4% | +7.9% | -5 | 4 | 55 |
+| **KOTAKBANK** | A: Base near trigger | 537.0 | 489.6 | 655.8 | 1:2.5 | 8.8% | +14.5% | -9 | 10 | 54 |
+| **ETERNAL** | A: Base near trigger | 382.0 | 356.5 | 445.8 | 1:2.5 | 6.7% | +8.2% | +2 | 19 | 53 |
+| **GAIL** | A: Base near trigger | 198.5 | 184.3 | 234.0 | 1:2.5 | 7.1% | +6.4% | 0 | 35 | 42 |
 
 ## 🏭 Top industries (median 3-mo return)
 
-- Information Technology: **+13.0%**
-- Services: **+8.1%**
-- Healthcare: **+7.2%**
-- Realty: **+6.6%**
-- Financial Services: **+4.5%**
+- Information Technology: **+14.3%**
+- Healthcare: **+7.6%**
+- Services: **+6.1%**
+- Realty: **+6.0%**
+- Fast Moving Consumer Goods: **+5.8%**
 
 ---
 _Position sizing assumes ₹100,000 capital at 0.5% risk per trade. Set alerts at Entry; buy only on volume; verify results dates. Educational tool, not advice._

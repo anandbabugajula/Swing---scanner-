@@ -1,6 +1,6 @@
 {
   "ETERNAL.NS": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-10",
     "next": "2027-01-21"
   },
   "NYKAA.NS": {
@@ -80,7 +80,7 @@
     "next": "2026-11-04"
   },
   "INDHOTEL.NS": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-10",
     "next": "2027-01-14"
   },
   "OIL.NS": {
@@ -100,7 +100,7 @@
     "next": "2027-01-21"
   },
   "KOTAKBANK.NS": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-10",
     "next": "2027-01-23"
   },
   "ADANIPORTS.NS": {
@@ -156,7 +156,7 @@
     "next": "2027-01-26"
   },
   "ICICIBANK.NS": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-10",
     "next": "2027-01-14"
   },
   "MARICO.NS": {
@@ -170,5 +170,13 @@
   "AXISBANK.NS": {
     "checked": "2026-12-08",
     "next": "2027-01-25"
+  },
+  "INDIGO.NS": {
+    "checked": "2026-12-10",
+    "next": "2027-01-21"
+  },
+  "GAIL.NS": {
+    "checked": "2026-12-10",
+    "next": "2027-01-28"
   }
 }
