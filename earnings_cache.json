@@ -44,7 +44,7 @@
     "next": "2026-11-12"
   },
   "MOTILALOFS.NS": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "next": null
   },
   "RADICO.NS": {
@@ -60,7 +60,7 @@
     "next": "2027-02-06"
   },
   "PERSISTENT.NS": {
-    "checked": "2026-11-24",
+    "checked": "2026-12-15",
     "next": "2027-01-19"
   },
   "ABCAPITAL.NS": {
@@ -128,11 +128,11 @@
     "next": "2027-01-21"
   },
   "TECHM.NS": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-15",
     "next": "2027-01-14"
   },
   "DLF.NS": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "next": "2027-01-14"
   },
   "UNIONBANK.NS": {
@@ -168,7 +168,7 @@
     "next": "2027-01-21"
   },
   "AXISBANK.NS": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "next": "2027-01-25"
   },
   "INDIGO.NS": {
@@ -182,5 +182,9 @@
   "HDFCBANK.NS": {
     "checked": "2026-12-11",
     "next": "2027-01-16"
+  },
+  "BANKBARODA.NS": {
+    "checked": "2026-12-15",
+    "next": "2027-01-29"
   }
 }

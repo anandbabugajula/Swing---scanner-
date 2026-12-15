@@ -1,0 +1,10 @@
+Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
+HDFCBANK,HDFC Bank Ltd.,Financial Services,A: Base near trigger,879.0,879.9,814.05,1044.53,7.5,2.5,16.2,2.0,0.7,2874.0,Yes,69.0,50.0,19,7,6159.0
+DLF,DLF Ltd.,Realty,A: Base near trigger,807.7,816.0,770.3,930.25,5.6,2.5,12.7,2.3,0.4,212.0,Yes,68.0,58.0,10,10,8160.0
+INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,A: Base near trigger,911.95,934.1,877.9,1074.6,6.0,2.5,17.0,2.4,0.7,305.0,-,63.0,61.0,2,8,7473.0
+BANKBARODA,Bank of Baroda,Financial Services,A: Base near trigger,297.0,300.75,272.23,372.05,9.5,2.5,14.5,2.5,0.5,388.0,Yes,61.0,61.0,0,17,5113.0
+AXISBANK,Axis Bank Ltd.,Financial Services,A: Base near trigger,1466.7,1481.0,1380.0,1733.5,6.8,2.5,7.3,2.2,0.5,1104.0,Yes,60.0,45.0,15,4,5924.0
+PERSISTENT,Persistent Systems Ltd.,Information Technology,A: Base near trigger,6371.5,6505.0,6100.5,7516.25,6.2,2.5,5.2,2.7,0.4,330.0,Yes,59.0,59.0,0,1,6505.0
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,A: Base near trigger,1300.5,1317.5,1195.7,1622.0,9.2,2.5,17.7,3.3,0.8,179.0,Yes,57.0,39.0,18,4,5270.0
+TECHM,Tech Mahindra Ltd.,Information Technology,A: Base near trigger,965.1,972.8,878.5,1208.55,9.7,2.5,17.1,2.8,1.2,506.0,Yes,57.0,57.0,0,5,4864.0
+INDIGO,InterGlobe Aviation Ltd.,Services,A: Base near trigger,5778.5,5822.0,5429.0,6804.5,6.8,2.5,6.4,2.2,0.5,436.0,-,50.0,50.0,0,1,5822.0
