@@ -44,7 +44,7 @@
     "next": "2026-11-12"
   },
   "MOTILALOFS.NS": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "next": null
   },
   "RADICO.NS": {
@@ -56,11 +56,11 @@
     "next": "2026-10-29"
   },
   "DIVISLAB.NS": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-22",
     "next": "2027-02-06"
   },
   "PERSISTENT.NS": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "next": "2027-01-19"
   },
   "ABCAPITAL.NS": {
@@ -128,11 +128,11 @@
     "next": "2027-01-21"
   },
   "TECHM.NS": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "next": "2027-01-14"
   },
   "DLF.NS": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "next": "2027-01-14"
   },
   "UNIONBANK.NS": {
@@ -160,7 +160,7 @@
     "next": "2027-01-14"
   },
   "MARICO.NS": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-22",
     "next": "2027-01-29"
   },
   "DRREDDY.NS": {
