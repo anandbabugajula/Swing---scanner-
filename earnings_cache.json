@@ -184,7 +184,7 @@
     "next": "2027-01-16"
   },
   "BANKBARODA.NS": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-23",
     "next": "2027-01-29"
   },
   "360ONE.NS": {
@@ -194,5 +194,17 @@
   "HCLTECH.NS": {
     "checked": "2026-12-18",
     "next": "2027-01-11"
+  },
+  "PHOENIXLTD.NS": {
+    "checked": "2026-12-23",
+    "next": "2027-01-28"
+  },
+  "M&M.NS": {
+    "checked": "2026-12-23",
+    "next": "2027-02-11"
+  },
+  "BANKINDIA.NS": {
+    "checked": "2026-12-23",
+    "next": null
   }
 }
