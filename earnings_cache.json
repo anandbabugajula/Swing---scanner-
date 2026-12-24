@@ -16,7 +16,7 @@
     "next": "2026-11-20"
   },
   "AUROPHARMA.NS": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-24",
     "next": "2027-02-09"
   },
   "TORNTPHARM.NS": {
@@ -206,5 +206,9 @@
   "BANKINDIA.NS": {
     "checked": "2026-12-23",
     "next": null
+  },
+  "TATACONSUM.NS": {
+    "checked": "2026-12-24",
+    "next": "2027-01-27"
   }
 }
