@@ -1,4 +1,4 @@
-# 📡 Swing Scan — 2026-12-25
+# 📡 Swing Scan — 2026-12-28
 
 **Market filter:** GREEN-LIGHT: Nifty above 50-DMA, 20-DMA > 50-DMA  
 **Breadth:** 44% of 198 stocks above 50-DMA
