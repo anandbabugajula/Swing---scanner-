@@ -1,8 +1,8 @@
 Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
-DIVISLAB,Divi's Laboratories Ltd.,Healthcare,A: Base near trigger,12929.0,13040.0,12333.0,14807.5,5.4,2.5,29.9,2.3,0.7,680.0,Yes,88.0,88.0,0,0,0.0
-MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,A: Base near trigger,1289.4,1330.0,1200.7,1653.25,9.7,2.5,19.7,3.2,0.6,167.0,Yes,66.0,66.0,0,3,3990.0
-BANKBARODA,Bank of Baroda,Financial Services,A: Base near trigger,294.5,303.1,272.9,378.6,10.0,2.5,17.3,2.8,0.3,342.0,Yes,61.0,61.0,0,16,4850.0
-TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,A: Base near trigger,1140.0,1171.6,1110.3,1324.85,5.2,2.5,7.5,2.4,0.3,131.0,-,53.0,53.0,0,8,9373.0
-MARICO,Marico Ltd.,Fast Moving Consumer Goods,A: Base near trigger,950.0,972.0,923.2,1094.0,5.0,2.5,6.1,2.0,0.3,167.0,-,52.0,52.0,0,10,9720.0
-PHOENIXLTD,Phoenix Mills Ltd.,Realty,A: Base near trigger,2296.9,2348.1,2165.4,2804.85,7.8,2.5,9.2,3.3,0.7,170.0,Yes,51.0,51.0,0,2,4696.0
-AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,A: Base near trigger,1928.5,1978.0,1825.0,2360.5,7.7,2.5,5.5,2.2,1.0,227.0,Yes,49.0,49.0,0,3,5934.0
+DIVISLAB,Divi's Laboratories Ltd.,Healthcare,A: Base near trigger,12954.0,13040.0,12333.0,14807.5,5.4,2.5,26.3,2.2,0.6,677.0,Yes,83.0,88.0,-5,0,0.0
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,516.75,537.05,504.5,618.42,6.1,2.5,16.8,2.1,0.5,744.0,Yes,72.0,72.0,0,15,8056.0
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,A: Base near trigger,1295.5,1330.0,1200.7,1653.25,9.7,2.5,16.0,3.1,0.5,159.0,Yes,62.0,66.0,-4,3,3990.0
+BANKBARODA,Bank of Baroda,Financial Services,A: Base near trigger,295.0,303.1,272.9,378.6,10.0,2.5,16.3,2.7,0.4,332.0,Yes,61.0,61.0,0,16,4850.0
+PERSISTENT,Persistent Systems Ltd.,Information Technology,B: Pullback to MA,6108.0,6128.23,5952.09,6505.0,2.9,2.14,8.3,2.9,0.5,236.0,Yes,58.0,58.0,0,2,12256.0
+PHOENIXLTD,Phoenix Mills Ltd.,Realty,A: Base near trigger,2385.0,2348.1,2165.4,2804.85,7.8,2.5,11.4,3.3,1.2,174.0,Yes,57.0,51.0,6,2,4696.0
+M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,A: Base near trigger,3452.0,3542.0,3337.3,4053.75,5.8,2.5,5.4,2.2,0.7,612.0,-,52.0,52.0,0,2,7084.0
