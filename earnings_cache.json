@@ -1,10 +1,10 @@
 {
   "ETERNAL.NS": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-31",
     "next": "2027-01-21"
   },
   "NYKAA.NS": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-31",
     "next": "2027-02-04"
   },
   "LAURUSLABS.NS": {
@@ -16,7 +16,7 @@
     "next": "2026-11-20"
   },
   "AUROPHARMA.NS": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "next": "2027-02-09"
   },
   "TORNTPHARM.NS": {
@@ -96,7 +96,7 @@
     "next": "2026-10-26"
   },
   "COFORGE.NS": {
-    "checked": "2026-11-23",
+    "checked": "2026-12-31",
     "next": "2027-01-21"
   },
   "KOTAKBANK.NS": {
@@ -184,11 +184,11 @@
     "next": "2027-01-16"
   },
   "BANKBARODA.NS": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "next": "2027-01-29"
   },
   "360ONE.NS": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-31",
     "next": "2027-01-14"
   },
   "HCLTECH.NS": {
