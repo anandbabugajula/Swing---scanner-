@@ -8,8 +8,8 @@
     "next": "2027-02-04"
   },
   "LAURUSLABS.NS": {
-    "checked": "2026-10-28",
-    "next": "2026-10-29"
+    "checked": "2027-01-01",
+    "next": "2027-01-22"
   },
   "BOSCHLTD.NS": {
     "checked": "2026-09-22",
@@ -132,7 +132,7 @@
     "next": "2027-01-14"
   },
   "DLF.NS": {
-    "checked": "2026-12-22",
+    "checked": "2027-01-01",
     "next": "2027-01-14"
   },
   "UNIONBANK.NS": {
@@ -152,7 +152,7 @@
     "next": "2027-02-03"
   },
   "MANKIND.NS": {
-    "checked": "2026-12-17",
+    "checked": "2027-01-01",
     "next": "2027-01-26"
   },
   "ICICIBANK.NS": {
@@ -210,5 +210,9 @@
   "TATACONSUM.NS": {
     "checked": "2026-12-24",
     "next": "2027-01-27"
+  },
+  "HDFCAMC.NS": {
+    "checked": "2027-01-01",
+    "next": "2027-01-14"
   }
 }

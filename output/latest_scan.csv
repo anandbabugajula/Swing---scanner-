@@ -1,10 +1,12 @@
 Symbol,Company,Industry,Setup,Close,Entry,Stop,Target,Risk_pct,RR,RS_3m,ATR_pct,Vol_x,Turnover_cr,TopSector,Score,PrevScore,ScoreDelta,Qty,CapitalUsed
-DIVISLAB,Divi's Laboratories Ltd.,Healthcare,A: Fresh breakout,13290.0,13290.0,12333.0,15657.5,7.2,2.47,29.8,2.3,3.7,786.0,Yes,90.0,90.0,0,0,0.0
-MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,A: Base near trigger,1325.0,1330.0,1213.0,1622.5,8.8,2.5,20.4,3.1,1.8,171.0,Yes,75.0,70.0,5,4,5320.0
-360ONE,360 ONE WAM Ltd.,Financial Services,A: Base near trigger,1264.0,1296.9,1221.1,1486.4,5.8,2.5,10.3,2.9,1.5,105.0,Yes,72.0,72.0,0,6,7781.0
-PHOENIXLTD,Phoenix Mills Ltd.,Realty,A: Fresh breakout,2402.3,2402.3,2165.4,2951.3,9.9,2.32,13.1,3.3,4.9,193.0,Yes,71.0,53.0,18,2,4805.0
-BANKBARODA,Bank of Baroda,Financial Services,A: Base near trigger,293.85,303.1,281.6,356.85,7.1,2.5,16.5,2.7,0.6,306.0,Yes,70.0,70.0,0,23,6971.0
-ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,413.5,414.0,375.65,509.88,9.3,2.5,15.1,2.2,1.3,908.0,Yes,68.0,68.0,0,13,5382.0
-COFORGE,Coforge Ltd.,Information Technology,A: Base near trigger,2291.0,2353.0,2168.4,2814.5,7.8,2.5,20.0,3.1,1.6,449.0,Yes,67.0,67.0,0,2,4706.0
-NYKAA,FSN E-Commerce Ventures Ltd.,Consumer Services,A: Base near trigger,383.8,387.0,362.7,447.75,6.3,2.5,6.6,2.5,3.9,191.0,Yes,58.0,58.0,0,20,7740.0
-AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,A: Base near trigger,1948.0,1978.0,1855.4,2284.5,6.2,2.5,5.8,2.0,3.0,239.0,Yes,57.0,57.0,0,4,7912.0
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,A: Base near trigger,521.7,527.5,504.5,585.0,4.4,2.5,18.8,2.2,1.1,701.0,Yes,82.0,82.0,0,21,11078.0
+DIVISLAB,Divi's Laboratories Ltd.,Healthcare,A: Base near trigger,13080.0,13298.0,12333.0,15710.5,7.3,2.5,25.9,2.4,1.0,783.0,Yes,71.0,90.0,-19,0,0.0
+COFORGE,Coforge Ltd.,Information Technology,A: Base near trigger,2290.0,2353.0,2168.4,2814.5,7.8,2.5,18.1,3.1,0.6,448.0,Yes,70.0,67.0,3,2,4706.0
+360ONE,360 ONE WAM Ltd.,Financial Services,A: Base near trigger,1285.0,1313.3,1225.7,1532.3,6.7,2.5,12.7,2.8,0.7,106.0,Yes,67.0,72.0,-5,5,6566.0
+MANKIND,Mankind Pharma Ltd.,Healthcare,A: Base near trigger,2846.5,2864.7,2728.1,3206.2,4.8,2.5,5.8,2.1,1.0,104.0,Yes,67.0,67.0,0,3,8594.0
+ETERNAL,Eternal Ltd.,Consumer Services,A: Base near trigger,417.0,415.5,381.5,500.5,8.2,2.5,14.9,2.2,0.6,908.0,Yes,65.0,68.0,-3,14,5817.0
+LAURUSLABS,Laurus Labs Ltd.,Healthcare,B: Pullback to MA,2687.0,2697.38,2583.02,2931.3,4.2,2.05,22.6,3.6,0.7,698.0,Yes,65.0,65.0,0,4,10790.0
+DLF,DLF Ltd.,Realty,A: Base near trigger,788.15,813.05,770.4,919.67,5.2,2.5,7.7,2.2,0.4,173.0,Yes,64.0,64.0,0,11,8944.0
+HDFCAMC,HDFC Asset Management Company Ltd.,Financial Services,A: Base near trigger,2686.3,2785.4,2600.5,3247.65,6.6,2.5,5.6,2.5,0.5,158.0,Yes,59.0,59.0,0,2,5571.0
+M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,A: Base near trigger,3480.3,3542.0,3348.0,4027.0,5.5,2.5,5.1,2.3,0.9,547.0,-,54.0,54.0,0,2,7084.0
+NYKAA,FSN E-Commerce Ventures Ltd.,Consumer Services,A: Base near trigger,385.6,387.0,364.9,442.25,5.7,2.5,7.4,2.5,0.5,191.0,Yes,53.0,58.0,-5,22,8514.0
